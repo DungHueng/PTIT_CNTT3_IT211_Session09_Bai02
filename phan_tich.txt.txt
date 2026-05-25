@@ -1,0 +1,9 @@
+Phân tích: Phân loại Log Levels
+
+- Trường hợp thành công: dùng INFO → vì đây là thông tin bình thường, giúp theo dõi hoạt động hệ thống.
+
+- Trường hợp người dùng nhập sai mã hoặc mã hết hạn: dùng WARN → vì đây là lỗi nghiệp vụ,
+ không phải lỗi hệ thống, chỉ cảnh báo để tham khảo.
+
+- Trường hợp lỗi logic hoặc database: dùng ERROR → vì đây là lỗi nghiêm trọng,
+cần xử lý gấp để đảm bảo hệ thống ổn định.
